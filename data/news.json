@@ -339,12 +339,6 @@
     },
     {
       "source": "主要選手ニュース",
-      "title": "平野美宇が振り返る早田ひなとの黄金世代対決 復活Vも果たした26歳が狙う2027年の全日本タイトル奪取「壁になります」【Tリーグ】 - スポーツブル",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9yUVF5a2g2N2dxVWxpajB3R0VpQ1h6MFVSMVBnUDhjRTBhbnJKTk45MjIzel9mVnJCVW5KQktpMVZJYk1oSURV?oc=5",
-      "time": "最新"
-    },
-    {
-      "source": "主要選手ニュース",
       "title": "張本智和 日台エース対決を制す！大会2連覇へ8強入り 準々決勝は戸上隼輔と激突【卓球 WTTファイナルズ香港】 - テレビ東京",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sOU5wYWtUQ2ZkcUFGRGQ1TWoyRkNzckdhOXQ1X21nd0N1VUR1YW4wdVJfc3pTUHlVYWdpUGxRT3RiR3JkSEU5TTJSTGpaemg5MzVRNlpiaFAzcHZKY05YT3lUUHlObzlxc2pTUUdvQUw?oc=5",
       "time": "最新"
@@ -354,55 +348,61 @@
       "title": "【卓球】8強は日本と中国のみ 早田ひなはフルゲームの死闘で世界1位を撃破 張本美和と橋本帆乃香の3選手が勝ち上がる＜WTTファイナルズ香港＞ - 日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2cnR3WmJLRzZNLTRoZXJhNjFOVExoTTk2V3A1UnZMeXBOSGtLaW5wTlFUeFNNVHFpdjhveXEwMURCUDJFX2pyVnBWd19GdmFuTmRsX0V0VGtnZGgwRjMzZWxqX1RKUVlDTURXWlNRVFFla1N2UTlQRHJOQQ?oc=5",
       "time": "最新"
+    },
+    {
+      "source": "主要選手ニュース",
+      "title": "卓球 WTTファイナルズ 香港 混合ダブルスは王楚欽／孫穎莎が優勝｜卓球レポート - バタフライ卓球用品",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fZDM3ZHRPNjdyYk1zcW55QWMzd1F1dS05VGVDS1UwSVZVWEhXUEk1WFBVclhncm9HZjg2SEtuUlE2RnFEaVh2ci02UWsyZmNBWDVqbGhVbGJaLTJBZDJibnJESkY5eXd1RFRsVjMydmxKNnFp?oc=5",
+      "time": "最新"
     }
   ],
   "global": [
     {
       "source": "🇨🇳 中国",
-      "title": "📌 [AI和訳] 中国乒协发布处罚决定",
+      "title": "📌 [AI和訳] 卓球選手権では温瑞波選手が男子シングルスで優勝、クアイマン選手が女子シングルスで優勝し「四冠」を達成した。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yaTRxRy1aXzE0elVBaTZBRi0wc0p6c0tFWVdXREtIYWFVWHM3N0ZDRm1OeFdOMHVNV0IwYXRtXzNXTjFmVXlzM3YyV3VoZTdNclozYWdfWHpWS29ZVEpzNmoyazhzR29QWS1mUlprdWh0VUpGeGlRdlBLdDJ1WWM?oc=5",
+      "orig": "乒乓球全锦赛温瑞博男单夺冠 蒯曼女单折桂成就“四冠王” - 新华网",
+      "summary": "【🇨🇳 中国速報】「卓球選手権では温瑞波選手が男子シングルスで優勝、クアイマン選手が女子シングルスで優勝し「四冠」を達成した。」に関する現地メディアの最新トピックス記事です。",
+      "time": "最新"
+    },
+    {
+      "source": "🇨🇳 中国",
+      "title": "📌 [AI和訳] 【卓球】女子シングルスで孫穎莎が5年連続世界一に",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYQnIzZTFLemhrdDhxTDhEbzltelVEN096OXFWSXFjLVZ3QTZVeUZiV2NlRG5fM3NOcGdsclNfODJONm90UGNuQ19QQmFtdlE3RmoyNGIzaG5qcFVYV1FsVEkxVW90TU1qS1NLckpkV2xjdERHQUE?oc=5",
+      "orig": "[乒乓球]孙颖莎连续五年锁定女单年终世界第一 - CCTV节目官网",
+      "summary": "【🇨🇳 中国速報】「【卓球】女子シングルスで孫穎莎が5年連続世界一に」に関する現地メディアの最新トピックス記事です。",
+      "time": "最新"
+    },
+    {
+      "source": "🇨🇳 中国",
+      "title": "📌 [AI和訳] 中国卓球協会がペナルティ決定を下す",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrWnhfOTExTXJFemJ6TmI4V1VTbDU5NjNDOW1zT05fYzJvSDFUVEJQbHhaWHRuZUo3eUxGcWY1X0EzTzVKa3V0ZXpTR3dpMU0?oc=5",
       "orig": "中国乒协发布处罚决定 - 凤凰网",
-      "summary": "【🇨🇳 中国速報】「中国乒协发布处罚决定」に関する現地メディアの最新トピックス記事です。",
-      "time": "最新"
-    },
-    {
-      "source": "🇨🇳 中国",
-      "title": "📌 [AI和訳] 摔拍并对裁判员出言不逊 乒乓球运动员周雨被禁赛一年",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS0tBVkFxeVhxWUxNR0Jfdzc0NlVFaEwtektyUG84Qy1HeWZ3dWVrMzB1Z01jaEdHWFo1ejRNS1hwUmZsdThlMjR5UHhISUpvN3hnZll0QzhXdUFiR1dhNUo1aUpfY3A2WTg4REMzNzQ1M0dPNERyc2VLWWxXR1Uwcw?oc=5",
-      "orig": "摔拍并对裁判员出言不逊 乒乓球运动员周雨被禁赛一年 - 新华网",
-      "summary": "【🇨🇳 中国速報】「摔拍并对裁判员出言不逊 乒乓球运动员周雨被禁赛一年」に関する現地メディアの最新トピックス記事です。",
-      "time": "最新"
-    },
-    {
-      "source": "🇨🇳 中国",
-      "title": "📌 [AI和訳] 乒乓球奥运冠军陈玘，入职南京航空航天大学",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc1pDMU9LdFhVM2ludGFLOEpSQUdoVVJoNG5heVlRX01COENjOVBwZTJIR3pFMDNtb1FpdTJ4ZXJDTFdIVGUzRHN3cWFDaDNBY2ZkVDJ5cnVOdnNVYlVHVTdpbGxTMkx3aUdQamN3bmd1Y0tFUmsxYVF3ZWZycXpGRVZGVU83UjMxcHlB?oc=5",
-      "orig": "乒乓球奥运冠军陈玘，入职南京航空航天大学 - 新浪财经_金融信息服务商",
-      "summary": "【🇨🇳 中国速報】「乒乓球奥运冠军陈玘，入职南京航空航天大学」に関する現地メディアの最新トピックス記事です。",
+      "summary": "【🇨🇳 中国速報】「中国卓球協会がペナルティ決定を下す」に関する現地メディアの最新トピックス記事です。",
       "time": "最新"
     },
     {
       "source": "🇰🇷 韓国",
-      "title": "📌 [AI和訳] 부평소방서, 부평소방서장배 탁구대회로 결속력 다지다",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTSVRHanE3bzZkTnNlcGhXNlB6MW9VODlwU1JYN0d4MGNjcDhrenhjSTFDa3hwc0dGZ3VjVDdab1dpNWtYbFE?oc=5",
-      "orig": "부평소방서, 부평소방서장배 탁구대회로 결속력 다지다 - 소방방재신문",
-      "summary": "【🇰🇷 韓国速報】「부평소방서, 부평소방서장배 탁구대회로 결속력 다지다」に関する現地メディアの最新トピックス記事です。",
+      "title": "📌 [AI和訳] 咸陽郡、高雲体育館・咸陽卓球会館改修公募選定",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HTlplUVRMSzRVQUhERF9tWGJCX2FiUXFaWUNhdUpveTlXSF85QWFGNUpYZTFnbVItUkVlbl9rWWh0azRhendlYjc5R0NGX3g1bHU1RFpraXVZWVRLMEN0dmJHYVBUTHlwVzI0?oc=5",
+      "orig": "함양군, 고운체육관·함양탁구회관 개보수 공모 선정 - 경남미디어",
+      "summary": "【🇰🇷 韓国速報】「咸陽郡、高雲体育館・咸陽卓球会館改修公募選定」に関する現地メディアの最新トピックス記事です。",
       "time": "最新"
     },
     {
       "source": "🇰🇷 韓国",
-      "title": "📌 [AI和訳] 막내가 65세인 영주 풍기시니어탁구교실…회원 20명 ‘사랑과 화합의 랠리’",
+      "title": "📌 [AI和訳] 全国大会予算全額削減⋯卓球界強力反発",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xeV9Gc0VXeEIwLW9lX1RMLXM3R3ZiQWxKYlBtUnh4alV5SzVUX2pZWjNUMWVPd2llSW9PQi1LU3oxbFFEbDUtYk5jaC00dmpzbGluQm03WVdaT3RPS1ZvQjQ1XzdiMWJrZ29ocHpyQjkyUG9V?oc=5",
+      "orig": "전국대회 예산 전액 삭감⋯탁구계 강력 반발 - 홍성신문",
+      "summary": "【🇰🇷 韓国速報】「全国大会予算全額削減⋯卓球界強力反発」に関する現地メディアの最新トピックス記事です。",
+      "time": "最新"
+    },
+    {
+      "source": "🇰🇷 韓国",
+      "title": "📌 [AI和訳] 末っ子が65歳の永州漂うシニア卓球教室…会員20人「愛と和合のラリー」",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zUGtkTzVwNWRvMEp2QzkwQXh3d0hMRFRVUXBDQXlrWWxYdTQ1OXJlZzhwNXFTUDNfbzFDX3pPMFRRaVFyU1NLWGo5X2psTkZYaFc5SjFNTU9OQQ?oc=5",
       "orig": "막내가 65세인 영주 풍기시니어탁구교실…회원 20명 ‘사랑과 화합의 랠리’ - 경북매일",
-      "summary": "【🇰🇷 韓国速報】「막내가 65세인 영주 풍기시니어탁구교실…회원 20명 ‘사랑과 화합의 랠리’」に関する現地メディアの最新トピックス記事です。",
-      "time": "最新"
-    },
-    {
-      "source": "🇰🇷 韓国",
-      "title": "📌 [AI和訳] 탁구 WTT 파이널스 2026: 장우진, 신유빈 출전 한국 대표팀 경기 결과 모아보기",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa2lCYU5BRkZXRHJYMU9hZ0t0SzN1MFJUVjU0bXJ4cHoyUmdGREI2SGg5alYtajdVY3BreW9oRGpEbzJMeG5sS3h4YVctQXN5WEVUeVp0OXdzemdKWDlaVW01OTVZTW9IVEtXUFhzYVJTbkJ5Wld5RGp0d25fNUNHamdxMzc1M29qYnRTYjF5akJjdXlMaVE0SnRn?oc=5",
-      "orig": "탁구 WTT 파이널스 2026: 장우진, 신유빈 출전 한국 대표팀 경기 결과 모아보기 - Olympic Channel",
-      "summary": "【🇰🇷 韓国速報】「탁구 WTT 파이널스 2026: 장우진, 신유빈 출전 한국 대표팀 경기 결과 모아보기」に関する現地メディアの最新トピックス記事です。",
+      "summary": "【🇰🇷 韓国速報】「末っ子が65歳の永州漂うシニア卓球教室…会員20人「愛と和合のラリー」」に関する現地メディアの最新トピックス記事です。",
       "time": "最新"
     }
   ]
